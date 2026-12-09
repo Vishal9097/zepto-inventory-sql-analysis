@@ -77,3 +77,30 @@ The analysis focuses on converting raw inventory data into meaningful business i
 ## Key Takeaway
 
 The analysis demonstrates how PostgreSQL can be used to transform raw inventory data into actionable insights related to inventory management, product availability, pricing, discounts, and stockout risk.
+
+## Key Insights
+
+- The analysis contains 3,731 valid product records after removing records with zero MRP.
+- 453 products are currently marked as out of stock.
+- Biscuits has the highest out-of-stock rate at approximately 28.57%.
+- Cooking Essentials has the highest inventory value among the categories, followed by Munchies.
+- Fruits & Vegetables has the highest average discount at approximately 15.46%.
+- High-value products were identified by combining available quantity with selling price.
+- The analysis also identified products where the actual selling price does not match the expected price calculated from MRP and discount percentage.
+
+## Business Recommendations
+
+### 1. Prioritize High Stockout Categories
+Categories with high stockout rates should receive greater attention during inventory planning and replenishment.
+
+### 2. Monitor High-Value Inventory
+Categories holding large amounts of inventory value should be monitored regularly to avoid excessive capital being tied up in inventory.
+
+### 3. Review Discount Strategy
+Categories with high average discounts should be reviewed to understand whether the discounts are supporting inventory objectives effectively.
+
+### 4. Prioritize High-Value Products
+Products with high inventory value should receive closer monitoring because they represent a larger amount of inventory value.
+
+### 5. Improve Data Quality
+Products with inconsistencies between MRP, discount percentage, and selling price should be investigated before using the data for further business decisions.
