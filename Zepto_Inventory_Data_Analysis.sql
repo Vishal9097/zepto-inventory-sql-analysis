@@ -153,8 +153,8 @@ WITH category_metrics AS (
 
 SELECT category,available_units,inventory_value,stockout_rate
 FROM category_metrics
--- WHERE stockout_rate > (SELECT AVG(stockout_rate) FROM category_metrics)
--- AND inventory_value > (SELECT AVG(inventory_value) FROM category_metrics)
+WHERE stockout_rate > (SELECT AVG(stockout_rate) FROM category_metrics)
+AND inventory_value > (SELECT AVG(inventory_value) FROM category_metrics)
 ORDER BY inventory_value DESC,stockout_rate DESC;
 
 
